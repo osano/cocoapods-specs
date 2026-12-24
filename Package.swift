@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ConsentSDK",
-            url: "https://libraries.osano.com/ios/OsanoConsentManagerSDK/OsanoConsentManagerSDK-3.7.2.zip",
-            checksum: "b238131caa6adb8f58f76904ac0aceba388121cc194d5f762d62a0c4302ad084"
+            url: "https://libraries.osano.com/ios/OsanoConsentManagerSDK/OsanoConsentManagerSDK-3.8.0.zip",
+            checksum: "58e85641b05d60e539d5005a01f3e14cec3188ce2ec2739503bddcecb98a43b8"
         ),
     ]
 )
